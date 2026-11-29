@@ -1,5 +1,13 @@
 # Changelog
 
+## [26.140.0](https://github.com/Koenkk/zigbee-herdsman-converters/compare/v26.139.0...v26.140.0) (2026-11-29)
+
+
+### Features
+
+* **add:** 9029425 ([#13959](https://github.com/Koenkk/zigbee-herdsman-converters/issues/13959)) ([0d29896](https://github.com/Koenkk/zigbee-herdsman-converters/commit/0d298966f58bc0701657e3b369582c948f9ea6f3))
+* Slacky-DIY OS_Thermostats: expose thermostat faults and schedules ([#13983](https://github.com/Koenkk/zigbee-herdsman-converters/issues/13983)) ([3a3ba79](https://github.com/Koenkk/zigbee-herdsman-converters/commit/3a3ba79f2811353c98dd63b3d888f3003ebb4d32))
+
 ## [26.139.0](https://github.com/Koenkk/zigbee-herdsman-converters/compare/v26.138.0...v26.139.0) (2026-11-29)
 
 
